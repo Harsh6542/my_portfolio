@@ -106,7 +106,7 @@ export const ContactSection = () => {
                 </div>
                 <div>
                   <p className="text-sm text-muted-foreground">Email</p>
-                  <p className="font-medium">harsh@example.com</p>
+                  <p className="font-medium">chandraharsh094@gmail.com</p>
                 </div>
               </div>
               <div className="glass p-4 rounded-xl flex items-center gap-4 card-hover">
@@ -115,7 +115,7 @@ export const ContactSection = () => {
                 </div>
                 <div>
                   <p className="text-sm text-muted-foreground">Location</p>
-                  <p className="font-medium">San Francisco, CA</p>
+                  <p className="font-medium">Bihar,Patna</p>
                 </div>
               </div>
             </div>

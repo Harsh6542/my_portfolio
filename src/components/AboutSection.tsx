@@ -2,10 +2,10 @@ import { motion } from "framer-motion";
 import { Code2, Palette, Rocket, Users } from "lucide-react";
 
 const highlights = [
-  { icon: Code2, label: "Clean Code", value: "5+ Years" },
+  { icon: Code2, label: "Clean Code", value: "1.5 Years" },
   { icon: Palette, label: "UI/UX Focus", value: "Pixel Perfect" },
-  { icon: Rocket, label: "Projects", value: "50+" },
-  { icon: Users, label: "Happy Clients", value: "30+" },
+  { icon: Rocket, label: "Projects", value: "5+" },
+,
 ];
 
 export const AboutSection = () => {
@@ -43,9 +43,11 @@ export const AboutSection = () => {
               {/* Image Container */}
               <div className="relative w-full h-full rounded-3xl glass overflow-hidden border-2 border-primary/20">
                 <div className="absolute inset-0 bg-gradient-to-br from-primary/20 to-transparent" />
-                <div className="w-full h-full flex items-center justify-center text-8xl">
-                  👨‍💻
-                </div>
+              <img 
+                src="/me.jpeg" 
+                alt="Harsh Chandra" 
+                className="w-full h-full object-cover"
+              />
               </div>
 
               {/* Floating Elements */}
@@ -81,9 +83,7 @@ export const AboutSection = () => {
               applications using cutting-edge technologies.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              When I'm not coding, you'll find me exploring new technologies, 
-              contributing to open-source projects, or sharing knowledge with 
-              the developer community. I believe in writing clean, maintainable 
+              When I'm not coding, you'll find me exploring new technologies. I believe in writing clean, maintainable 
               code that makes a real difference.
             </p>
 

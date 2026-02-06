@@ -5,10 +5,11 @@ import { Button } from "@/components/ui/button";
 const projects = [
   {
     id: 1,
-    title: "Project Alpha",
-    description: "A full-stack e-commerce platform with real-time inventory management and AI-powered recommendations.",
-    tags: ["React", "Node.js", "MongoDB", "Redis"],
-    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop",
+    title: "Health Buddies",
+    description:
+      "A full-stack Health care platform with real-time inventory management and AI-powered recommendations.",
+    tags: ["React.js", "Node.js", "MongoDB", "TypeScript"],
+    image: "/healthbuddies.png",
     liveUrl: "#",
     githubUrl: "#",
     span: "col-span-1 md:col-span-2",
@@ -16,37 +17,41 @@ const projects = [
   },
   {
     id: 2,
-    title: "Project Beta",
-    description: "Real-time collaboration tool for remote teams with video conferencing and shared workspaces.",
-    tags: ["TypeScript", "WebRTC", "PostgreSQL"],
-    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop",
+    title: "Airbnb Clone",
+    description:
+      "An online marketplace for short-and-long-term homestays, experiences and services in various countries and regions",
+    tags: ["Express.js", "Node.js", "MongoDB"],
+    image: "/airbnb.png",
     liveUrl: "#",
     githubUrl: "#",
     span: "col-span-1",
     height: "h-80",
   },
-  {
-    id: 3,
-    title: "Project Gamma",
-    description: "Mobile-first fitness tracking app with personalized workout plans.",
-    tags: ["React Native", "Express", "ML"],
-    image: "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?w=800&h=600&fit=crop",
-    liveUrl: "#",
-    githubUrl: "#",
-    span: "col-span-1",
-    height: "h-80",
-  },
-  {
-    id: 4,
-    title: "Project Delta",
-    description: "AI-powered content management system with automated SEO optimization and analytics dashboard.",
-    tags: ["Python", "FastAPI", "OpenAI", "React"],
-    image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&h=600&fit=crop",
-    liveUrl: "#",
-    githubUrl: "#",
-    span: "col-span-1 md:col-span-2",
-    height: "h-80",
-  },
+  // {
+  //   id: 3,
+  //   title: "Project Gamma",
+  //   description:
+  //     "Mobile-first fitness tracking app with personalized workout plans.",
+  //   tags: ["React Native", "Express", "ML"],
+  //   image: "/healthbuddies.png",
+  //   liveUrl: "#",
+  //   githubUrl: "#",
+  //   span: "col-span-1",
+  //   height: "h-80",
+  // },
+  // {
+  //   id: 4,
+  //   title: "Project Delta",
+  //   description:
+  //     "AI-powered content management system with automated SEO optimization and analytics dashboard.",
+  //   tags: ["Python", "FastAPI", "OpenAI", "React"],
+  //   image:
+  //     "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&h=600&fit=crop",
+  //   liveUrl: "#",
+  //   githubUrl: "#",
+  //   span: "col-span-1 md:col-span-2",
+  //   height: "h-80",
+  // },
 ];
 
 const containerVariants = {
@@ -78,9 +83,7 @@ export const ProjectsSection = () => {
           <h2 className="text-sm font-semibold text-primary uppercase tracking-wider mb-4">
             Featured Work
           </h2>
-          <p className="text-4xl md:text-5xl font-bold">
-            Projects I've Built
-          </p>
+          <p className="text-4xl md:text-5xl font-bold">Projects I've Built</p>
         </motion.div>
 
         <motion.div
@@ -123,7 +126,7 @@ export const ProjectsSection = () => {
                   {project.title}
                   <ArrowUpRight className="h-5 w-5 opacity-0 -translate-y-1 translate-x-1 group-hover:opacity-100 group-hover:translate-y-0 group-hover:translate-x-0 transition-all duration-300" />
                 </h3>
-                
+
                 <p className="text-muted-foreground mb-4 line-clamp-2">
                   {project.description}
                 </p>
